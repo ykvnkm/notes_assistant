@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 
 
 def get_connection():
-    host = os.getenv("RABBITMQ_HOST", "zorin.space")
+    host = os.getenv("RABBITMQ_HOST", "localhost")
     port = int(os.getenv("RABBITMQ_PORT", "10009"))
     user = os.getenv("RABBITMQ_USER", "guest")
     password = os.getenv("RABBITMQ_PASSWORD", "guest")
